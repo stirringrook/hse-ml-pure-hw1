@@ -1,0 +1,6 @@
+-r requirements.txt
+ipykernel>=6,<8
+nbconvert>=7,<8
+seaborn==0.13.2
+ydata-profiling==4.18.4
+setuptools<82  # ydata-profiling imports pkg_resources
